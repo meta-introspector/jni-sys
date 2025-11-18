@@ -10,7 +10,7 @@ readme = "README.md"
 categories = ["external-ffi-bindings"]
 keywords = ["java", "jni"]
 edition = "2021"
-rust-version = "1.65.0"
+# rust-version = "1.65.0"
 exclude = [
     "/.github",
     "/tests"
@@ -22,8 +22,8 @@ jni-sys-macros = { version = "0.1", path = "jni-sys-macros" }
 [dev-dependencies]
 trybuild = "1"
 
-[workspace]
-members = [
-    "systest",
-    "jni-sys-macros"
-]
+#[workspace]
+#members = [
+#    "systest",
+#    "jni-sys-macros"
+#]
